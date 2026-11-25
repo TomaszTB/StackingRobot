@@ -1,0 +1,48 @@
+{
+  "zero_offsets_deg": {
+    "base_yaw": 0.0,
+    "shoulder_pitch": 3.356,
+    "elbow_pitch": -3.024,
+    "wrist_pitch": -6.781,
+    "wrist_roll": 0.0
+  },
+  "corrections_deg": {
+    "shoulder_pitch": [
+      -4.312,
+      -0.186,
+      2.968
+    ],
+    "elbow_pitch": [
+      -2.484,
+      -1.172,
+      1.09
+    ],
+    "wrist_pitch": [
+      5.081,
+      8.638,
+      2.769
+    ]
+  },
+  "correction_range_deg": {
+    "shoulder_pitch": [
+      -94.2,
+      78.8
+    ],
+    "elbow_pitch": [
+      -56.2,
+      124.7
+    ],
+    "wrist_pitch": [
+      -123.0,
+      16.9
+    ]
+  },
+  "note": "true joint angle = nominal + offset + sum_k c_k (nominal / 90 deg)^k, k = 1.. (xarm_ik/config.py); fitted by scripts/hand_eye_calibration.py",
+  "board_surface_z_m": -0.003,
+  "sessions": [
+    "logs/calibration/handeye_20261128_172000"
+  ],
+  "touches": [
+    "logs/calibration/tiptouch_20261127_173917"
+  ]
+}

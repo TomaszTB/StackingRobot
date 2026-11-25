@@ -1,0 +1,61 @@
+Run,Tilt,Stack x,Stack y,Upstack Pass/Fail,Downstack Pass/Fail,Fail Action,Failure Reason,Log
+1,auto,0.0093,-0.2074,pass,pass,,,logs/analysis/cups_20261128_195854_tiltauto
+2,auto,0.0163,-0.202,pass,fail,Cup 6 dropoff,Cup missed the stack,logs/analysis/cups_20261128_200541_tiltauto
+3,auto,0.0136,-0.2074,pass,pass,,,logs/analysis/cups_20261128_201312_tiltauto
+4,auto,0.0141,-0.2031,fail,N/A,Cup 3 pickup,Picked up two cups,logs/analysis/cups_20261128_202040_tiltauto
+5,auto,0.0149,-0.1986,pass,fail,start,Failed to detect cup 1,logs/analysis/cups_20261128_202319_tiltauto
+6,auto,0.0232,-0.2543,pass,pass,,,logs/analysis/cups_20261129_114314_tiltauto
+7,auto,0.0192,-0.254,pass,pass,,,logs/analysis/cups_20261129_115032_tiltauto
+8,auto,0.0247,-0.2525,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_115735_tiltauto
+9,auto,0.0078,-0.248,pass,fail,Cup 3 pickup,Gripper gripped above cup,logs/analysis/cups_20261129_120247_tiltauto
+10,auto,0.01,-0.2543,pass,pass,,,logs/analysis/cups_20261129_121013_tiltauto
+11,90 deg,0.0117,-0.2015,pass,pass,,,logs/analysis/cups_20261129_123821_tilt90
+12,90 deg,0.0161,-0.2036,fail,N/A,Cup 3 pickup,Gripper grasped above cup,logs/analysis/cups_20261129_124510_tilt90
+13,90 deg,0.0099,-0.2085,pass,fail,Cup 2 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_125157_tilt90
+14,90 deg,0.0139,-0.1992,pass,pass,,,logs/analysis/cups_20261129_125611_tilt90
+15,90 deg,0.0176,-0.2049,pass,pass,,,logs/analysis/cups_20261129_130247_tilt90
+16,90 deg,0.0206,-0.257,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_131057_tilt90
+17,90 deg,0.0161,-0.2536,fail,N/A,Cup 6 dropoff,Cup fell off of pyramid,logs/analysis/cups_20261129_131547_tilt90
+18,90 deg,0.014,-0.2485,fail,N/A,Cup 5 pickup,Grasped low; picked up two cups,logs/analysis/cups_20261129_131915_tilt90
+19,90 deg,0.0137,-0.2549,fail,N/A,Cup 1 pickup,Grapsed too low; picked up 2 cups,logs/analysis/cups_20261129_132233_tilt90
+20,90 deg,0.0172,-0.2598,pass,pass,,,logs/analysis/cups_20261129_132308_tilt90
+21,80 deg,0.0144,-0.2115,pass,pass,,,logs/analysis/cups_20261129_132954_tilt80
+22,80 deg,0.0144,-0.214,pass,fail,Cup 6 dropoff,"Cup missed stack, fell off",logs/analysis/cups_20261129_133615_tilt80
+23,80 deg,0.0084,-0.2044,pass,pass,,,logs/analysis/cups_20261129_134255_tilt80
+24,80 deg,0.0147,-0.209,fail,N/A,Cup 1 pickup,Grasped too low; picked up 2 cups,logs/analysis/cups_20261129_134919_tilt80
+25,80 deg,0.011,-0.21,pass,pass,,,logs/analysis/cups_20261129_135008_tilt80
+26,80 deg,0.0164,-0.2575,fail,N/A,Cup 4 dropoff,"Cup placed too far from robot, fell off of pyramid",logs/analysis/cups_20261129_135735_tilt80
+27,80 deg,0.022,-0.2516,pass,fail,Cup 6 dropoff,"Cup missed stack, knocked stack over",logs/analysis/cups_20261129_140022_tilt80
+28,80 deg,0.0119,-0.2453,pass,fail,Cup 6 dropoff,"Cup 5 was placed leaning, cup 6 dropoff failed",logs/analysis/cups_20261129_140654_tilt80
+29,80 deg,0.011,-0.2553,pass,pass,,,logs/analysis/cups_20261129_141357_tilt80
+30,80 deg,0.0149,-0.2652,fail,N/A,Cup 1 pickup,Graped too low; picked up 2 cups,logs/analysis/cups_20261129_142031_tilt80
+31,70 deg,0.0087,-0.2107,fail,N/A,Cup 3 pickup,Picked up two cups,logs/analysis/cups_20261129_150022_tilt70
+32,70 deg,0.0095,-0.1967,pass,pass,,,logs/analysis/cups_20261129_150315_tilt70
+33,70 deg,0.0105,-0.209,fail,N/A,Cup 6 dropoff,Cup fell off of pyramid,logs/analysis/cups_20261129_150943_tilt70
+34,70 deg,0.0172,-0.2062,fail,N/A,Cup 4 dropoff,Cup fell off of pyramid,logs/analysis/cups_20261129_151300_tilt70
+35,70 deg,0.0154,-0.2062,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_151519_tilt70
+36,70 deg,0.0114,-0.255,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_151917_tilt70
+37,70 deg,0.0192,-0.2541,pass,fail,Cup 5 dropoff,"Cup 4 was leaning on stack, failed to place cup 5 on stack",logs/analysis/cups_20261129_152259_tilt70
+38,70 deg,0.0094,-0.2557,pass,fail,Cup 4 dropoff,Cup missed stack,logs/analysis/cups_20261129_152920_tilt70
+39,70 deg,0.0122,-0.2567,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyraid,logs/analysis/cups_20261129_153444_tilt70
+40,70 deg,0.0109,-0.2509,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_153838_tilt70
+41,60 deg,0.0132,-0.2089,pass,pass,,,logs/analysis/cups_20261129_154609_tilt60
+42,60 deg,0.0105,-0.2,pass,fail,start,Failed to detect cup 1,logs/analysis/cups_20261129_155247_tilt60
+43,60 deg,0.0127,-0.2038,fail,N/A,Cup 4 dropoff,Cup fell off of pyramid,logs/analysis/cups_20261129_160010_tilt60
+44,60 deg,0.0099,-0.2024,pass,pass,,,logs/analysis/cups_20261129_160231_tilt60
+45,60 deg,0.0083,-0.2138,pass,fail,Cup 5 dropoff,"Cup 4 was leaning on stack, cup 5 failed placement",logs/analysis/cups_20261129_160857_tilt60
+46,60 deg,0.0189,-0.2544,fail,N/A,Cup 6 dropoff,Cup fell off of pyramid,logs/analysis/cups_20261129_161457_tilt60
+47,60 deg,0.0156,-0.2492,pass,pass,,,logs/analysis/cups_20261129_161839_tilt60
+48,60 deg,0.0183,-0.2529,pass,fail,Cup 3 pickup,Gripper missed cup,logs/analysis/cups_20261129_162514_tilt60
+49,60 deg,0.0155,-0.2497,pass,pass,,,logs/analysis/cups_20261129_162806_tilt60
+50,60 deg,0.0174,-0.2538,pass,pass,,,logs/analysis/cups_20261129_163526_tilt60
+51,50 deg,0.0125,-0.2089,pass,pass,,,logs/analysis/cups_20261129_165735_tilt50
+52,50 deg,0.0122,-0.199,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_170426_tilt50
+53,50 deg,0.0111,-0.2042,pass,pass,,,logs/analysis/cups_20261129_170806_tilt50
+54,50 deg,0.0061,-0.2056,pass,fail,start,Failed to detect cup 1,logs/analysis/cups_20261129_171453_tilt50
+55,50 deg,0.0101,-0.1971,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_171856_tilt50
+56,50 deg,0.0132,-0.2566,pass,pass,,,logs/analysis/cups_20261129_172524_tilt50
+57,50 deg,0.0182,-0.2445,pass,fail,Cup 1 pickup,Gripper pushed cup off of pyramid,logs/analysis/cups_20261129_173152_tilt50
+58,50 deg,0.0076,-0.2574,fail,N/A,Cup 4 dropoff,Cup fell off of pyramid,logs/analysis/cups_20261129_173514_tilt50
+59,50 deg,0.0159,-0.2575,fail,N/A,Cup 6 dropoff,cup fell off of pyramid,logs/analysis/cups_20261129_173740_tilt50
+60,50 deg,0.0168,-0.2565,pass,pass,,,logs/analysis/cups_20261129_174058_tilt50

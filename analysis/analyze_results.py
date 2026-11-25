@@ -3,7 +3,7 @@ joined with each run's logs/<material>_block_<mode>_loop_..._run<N>.csv log.
 
 Progress comes from the sheet (runs were sometimes left going past a failure,
 so where a log stops isn't the failure point); everything else from the logs.
-Saves PDF figures and CSV tables to analysis/figures/.
+Saves PDF figures and CSV tables to analysis/figures/project_2/.
 
 Usage:
     uv run --with matplotlib python analysis/analyze_results.py
@@ -27,7 +27,7 @@ from matplotlib.patches import Patch  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS_PATH = ROOT / "analysis" / "project_2_results.csv"
 LOG_DIR = ROOT / "logs"
-OUT_DIR = ROOT / "analysis" / "figures"
+OUT_DIR = ROOT / "analysis" / "figures" / "project_2"
 SEQUENCE_PATHS = {"wood": ROOT / "wood_block_pyramid.csv", "silicone": ROOT / "silicone_block_pyramid.csv"}
 MATERIALS = ("wood", "silicone")
 MODES = ("open", "closed")

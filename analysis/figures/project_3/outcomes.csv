@@ -1,0 +1,145 @@
+tilt,distance,phase,reason,trials
+50 deg,near,up,picked up two cups,0
+50 deg,near,up,gripped above / missed cup,0
+50 deg,near,up,pushed cup off pyramid,0
+50 deg,near,up,cup fell off pyramid,0
+50 deg,near,up,missed / leaned on stack,0
+50 deg,near,up,cup not detected,0
+50 deg,near,down,picked up two cups,0
+50 deg,near,down,gripped above / missed cup,0
+50 deg,near,down,pushed cup off pyramid,2
+50 deg,near,down,cup fell off pyramid,0
+50 deg,near,down,missed / leaned on stack,0
+50 deg,near,down,cup not detected,1
+60 deg,near,up,picked up two cups,0
+60 deg,near,up,gripped above / missed cup,0
+60 deg,near,up,pushed cup off pyramid,0
+60 deg,near,up,cup fell off pyramid,1
+60 deg,near,up,missed / leaned on stack,0
+60 deg,near,up,cup not detected,0
+60 deg,near,down,picked up two cups,0
+60 deg,near,down,gripped above / missed cup,0
+60 deg,near,down,pushed cup off pyramid,0
+60 deg,near,down,cup fell off pyramid,0
+60 deg,near,down,missed / leaned on stack,1
+60 deg,near,down,cup not detected,1
+70 deg,near,up,picked up two cups,1
+70 deg,near,up,gripped above / missed cup,0
+70 deg,near,up,pushed cup off pyramid,0
+70 deg,near,up,cup fell off pyramid,2
+70 deg,near,up,missed / leaned on stack,0
+70 deg,near,up,cup not detected,0
+70 deg,near,down,picked up two cups,0
+70 deg,near,down,gripped above / missed cup,0
+70 deg,near,down,pushed cup off pyramid,1
+70 deg,near,down,cup fell off pyramid,0
+70 deg,near,down,missed / leaned on stack,0
+70 deg,near,down,cup not detected,0
+80 deg,near,up,picked up two cups,1
+80 deg,near,up,gripped above / missed cup,0
+80 deg,near,up,pushed cup off pyramid,0
+80 deg,near,up,cup fell off pyramid,0
+80 deg,near,up,missed / leaned on stack,0
+80 deg,near,up,cup not detected,0
+80 deg,near,down,picked up two cups,0
+80 deg,near,down,gripped above / missed cup,0
+80 deg,near,down,pushed cup off pyramid,0
+80 deg,near,down,cup fell off pyramid,0
+80 deg,near,down,missed / leaned on stack,1
+80 deg,near,down,cup not detected,0
+90 deg,near,up,picked up two cups,0
+90 deg,near,up,gripped above / missed cup,1
+90 deg,near,up,pushed cup off pyramid,0
+90 deg,near,up,cup fell off pyramid,0
+90 deg,near,up,missed / leaned on stack,0
+90 deg,near,up,cup not detected,0
+90 deg,near,down,picked up two cups,0
+90 deg,near,down,gripped above / missed cup,0
+90 deg,near,down,pushed cup off pyramid,1
+90 deg,near,down,cup fell off pyramid,0
+90 deg,near,down,missed / leaned on stack,0
+90 deg,near,down,cup not detected,0
+auto,near,up,picked up two cups,1
+auto,near,up,gripped above / missed cup,0
+auto,near,up,pushed cup off pyramid,0
+auto,near,up,cup fell off pyramid,0
+auto,near,up,missed / leaned on stack,0
+auto,near,up,cup not detected,0
+auto,near,down,picked up two cups,0
+auto,near,down,gripped above / missed cup,0
+auto,near,down,pushed cup off pyramid,0
+auto,near,down,cup fell off pyramid,0
+auto,near,down,missed / leaned on stack,1
+auto,near,down,cup not detected,1
+50 deg,far,up,picked up two cups,0
+50 deg,far,up,gripped above / missed cup,0
+50 deg,far,up,pushed cup off pyramid,0
+50 deg,far,up,cup fell off pyramid,2
+50 deg,far,up,missed / leaned on stack,0
+50 deg,far,up,cup not detected,0
+50 deg,far,down,picked up two cups,0
+50 deg,far,down,gripped above / missed cup,0
+50 deg,far,down,pushed cup off pyramid,1
+50 deg,far,down,cup fell off pyramid,0
+50 deg,far,down,missed / leaned on stack,0
+50 deg,far,down,cup not detected,0
+60 deg,far,up,picked up two cups,0
+60 deg,far,up,gripped above / missed cup,0
+60 deg,far,up,pushed cup off pyramid,0
+60 deg,far,up,cup fell off pyramid,1
+60 deg,far,up,missed / leaned on stack,0
+60 deg,far,up,cup not detected,0
+60 deg,far,down,picked up two cups,0
+60 deg,far,down,gripped above / missed cup,1
+60 deg,far,down,pushed cup off pyramid,0
+60 deg,far,down,cup fell off pyramid,0
+60 deg,far,down,missed / leaned on stack,0
+60 deg,far,down,cup not detected,0
+70 deg,far,up,picked up two cups,0
+70 deg,far,up,gripped above / missed cup,0
+70 deg,far,up,pushed cup off pyramid,0
+70 deg,far,up,cup fell off pyramid,0
+70 deg,far,up,missed / leaned on stack,0
+70 deg,far,up,cup not detected,0
+70 deg,far,down,picked up two cups,0
+70 deg,far,down,gripped above / missed cup,0
+70 deg,far,down,pushed cup off pyramid,3
+70 deg,far,down,cup fell off pyramid,0
+70 deg,far,down,missed / leaned on stack,2
+70 deg,far,down,cup not detected,0
+80 deg,far,up,picked up two cups,1
+80 deg,far,up,gripped above / missed cup,0
+80 deg,far,up,pushed cup off pyramid,0
+80 deg,far,up,cup fell off pyramid,1
+80 deg,far,up,missed / leaned on stack,0
+80 deg,far,up,cup not detected,0
+80 deg,far,down,picked up two cups,0
+80 deg,far,down,gripped above / missed cup,0
+80 deg,far,down,pushed cup off pyramid,0
+80 deg,far,down,cup fell off pyramid,0
+80 deg,far,down,missed / leaned on stack,2
+80 deg,far,down,cup not detected,0
+90 deg,far,up,picked up two cups,2
+90 deg,far,up,gripped above / missed cup,0
+90 deg,far,up,pushed cup off pyramid,0
+90 deg,far,up,cup fell off pyramid,1
+90 deg,far,up,missed / leaned on stack,0
+90 deg,far,up,cup not detected,0
+90 deg,far,down,picked up two cups,0
+90 deg,far,down,gripped above / missed cup,0
+90 deg,far,down,pushed cup off pyramid,1
+90 deg,far,down,cup fell off pyramid,0
+90 deg,far,down,missed / leaned on stack,0
+90 deg,far,down,cup not detected,0
+auto,far,up,picked up two cups,0
+auto,far,up,gripped above / missed cup,0
+auto,far,up,pushed cup off pyramid,0
+auto,far,up,cup fell off pyramid,0
+auto,far,up,missed / leaned on stack,0
+auto,far,up,cup not detected,0
+auto,far,down,picked up two cups,0
+auto,far,down,gripped above / missed cup,1
+auto,far,down,pushed cup off pyramid,1
+auto,far,down,cup fell off pyramid,0
+auto,far,down,missed / leaned on stack,0
+auto,far,down,cup not detected,0

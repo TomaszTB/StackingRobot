@@ -1,0 +1,12 @@
+tilt,distance,runs,mean_s,moving_s,settling_s,looks_s,other_s
+50 deg,near,2,380,262,31,59,29
+60 deg,near,2,377,261,30,59,28
+70 deg,near,1,374,261,29,56,28
+80 deg,near,3,370,258,28,56,29
+90 deg,near,3,373,258,29,57,30
+auto,near,2,378,261,29,57,30
+50 deg,far,2,379,261,27,59,32
+60 deg,far,3,374,259,28,57,30
+80 deg,far,1,376,261,28,58,29
+90 deg,far,1,375,259,26,60,30
+auto,far,3,379,262,31,61,25

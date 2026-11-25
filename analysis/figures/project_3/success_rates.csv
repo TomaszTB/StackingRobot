@@ -1,0 +1,25 @@
+sequence,tilt,distance,successes,trials,rate_pct,ci95_pct
+Up-stack,50 deg,near,5,5,100,57-100
+Up-stack,60 deg,near,4,5,80,38-96
+Up-stack,70 deg,near,2,5,40,12-77
+Up-stack,80 deg,near,4,5,80,38-96
+Up-stack,90 deg,near,4,5,80,38-96
+Up-stack,auto,near,4,5,80,38-96
+Up-stack,50 deg,far,3,5,60,23-88
+Up-stack,60 deg,far,4,5,80,38-96
+Up-stack,70 deg,far,5,5,100,57-100
+Up-stack,80 deg,far,3,5,60,23-88
+Up-stack,90 deg,far,2,5,40,12-77
+Up-stack,auto,far,5,5,100,57-100
+Full sequence,50 deg,near,2,5,40,12-77
+Full sequence,60 deg,near,2,5,40,12-77
+Full sequence,70 deg,near,1,5,20,4-62
+Full sequence,80 deg,near,3,5,60,23-88
+Full sequence,90 deg,near,3,5,60,23-88
+Full sequence,auto,near,2,5,40,12-77
+Full sequence,50 deg,far,2,5,40,12-77
+Full sequence,60 deg,far,3,5,60,23-88
+Full sequence,70 deg,far,0,5,0,-0-43
+Full sequence,80 deg,far,1,5,20,4-62
+Full sequence,90 deg,far,1,5,20,4-62
+Full sequence,auto,far,3,5,60,23-88

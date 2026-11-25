@@ -1,0 +1,49 @@
+component,distance,pickup,n,mean_mm,sd_mm
+Height (measured − planned),near,U1,30,-1.0,1.5
+Height (measured − planned),near,U2,29,-0.1,1.6
+Height (measured − planned),near,U3,29,-0.0,1.8
+Height (measured − planned),near,U4,28,+0.2,2.0
+Height (measured − planned),near,U5,24,+0.3,1.7
+Height (measured − planned),near,U6,24,+0.9,1.6
+Height (measured − planned),near,D1,17,-0.8,1.4
+Height (measured − planned),near,D2,17,-0.3,1.9
+Height (measured − planned),near,D3,16,-0.4,1.5
+Height (measured − planned),near,D4,16,-0.1,1.4
+Height (measured − planned),near,D5,16,-0.1,1.9
+Height (measured − planned),near,D6,15,-0.2,1.7
+Height (measured − planned),far,U1,30,-0.6,2.6
+Height (measured − planned),far,U2,28,+0.5,1.9
+Height (measured − planned),far,U3,28,-0.3,1.5
+Height (measured − planned),far,U4,28,-0.5,1.8
+Height (measured − planned),far,U5,25,+0.6,1.9
+Height (measured − planned),far,U6,24,+0.3,2.0
+Height (measured − planned),far,D1,16,-0.6,2.1
+Height (measured − planned),far,D2,15,-1.1,1.5
+Height (measured − planned),far,D3,15,+0.2,1.5
+Height (measured − planned),far,D4,14,+0.6,2.9
+Height (measured − planned),far,D5,13,+0.3,2.3
+Height (measured − planned),far,D6,12,+0.5,1.7
+"Reach (measured − planned, + away from the base)",near,U1,30,+2.0,2.9
+"Reach (measured − planned, + away from the base)",near,U2,29,+0.1,1.7
+"Reach (measured − planned, + away from the base)",near,U3,29,-0.1,1.2
+"Reach (measured − planned, + away from the base)",near,U4,28,-0.5,1.6
+"Reach (measured − planned, + away from the base)",near,U5,24,-0.2,1.5
+"Reach (measured − planned, + away from the base)",near,U6,24,+1.0,1.0
+"Reach (measured − planned, + away from the base)",near,D1,17,+1.8,1.1
+"Reach (measured − planned, + away from the base)",near,D2,17,+0.8,1.3
+"Reach (measured − planned, + away from the base)",near,D3,16,+1.4,2.2
+"Reach (measured − planned, + away from the base)",near,D4,16,-0.3,1.5
+"Reach (measured − planned, + away from the base)",near,D5,16,+0.5,1.0
+"Reach (measured − planned, + away from the base)",near,D6,15,-0.1,0.9
+"Reach (measured − planned, + away from the base)",far,U1,30,+1.4,2.4
+"Reach (measured − planned, + away from the base)",far,U2,28,+0.1,1.3
+"Reach (measured − planned, + away from the base)",far,U3,28,+0.8,1.2
+"Reach (measured − planned, + away from the base)",far,U4,28,+0.6,1.2
+"Reach (measured − planned, + away from the base)",far,U5,25,-0.2,1.0
+"Reach (measured − planned, + away from the base)",far,U6,24,+0.1,0.6
+"Reach (measured − planned, + away from the base)",far,D1,16,+1.5,1.5
+"Reach (measured − planned, + away from the base)",far,D2,15,+0.9,1.3
+"Reach (measured − planned, + away from the base)",far,D3,15,+1.2,2.9
+"Reach (measured − planned, + away from the base)",far,D4,14,+0.7,1.1
+"Reach (measured − planned, + away from the base)",far,D5,13,+0.6,0.8
+"Reach (measured − planned, + away from the base)",far,D6,12,+0.8,0.6

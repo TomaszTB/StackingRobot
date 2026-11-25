@@ -1,0 +1,11 @@
+tilt,distance,pickups_off_angle,pickups
+50 deg,near,42,42
+60 deg,near,35,45
+70 deg,near,14,32
+80 deg,near,15,49
+90 deg,near,21,47
+50 deg,far,40,40
+60 deg,far,46,46
+70 deg,far,24,39
+80 deg,far,9,41
+90 deg,far,2,31
